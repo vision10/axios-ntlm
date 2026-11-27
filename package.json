@@ -37,9 +37,9 @@
     "auth"
   ],
   "dependencies": {
-    "axios": "^1.20.0",
+    "axios": "^1.21.1",
     "des.js": "^1.1.0",
-    "js-md4": "^0.3.2"
+    "js-md4": "^0.5.0"
   },
   "devDependencies": {
     "@types/node": "^18.19.130",
