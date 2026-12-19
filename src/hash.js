@@ -2,8 +2,8 @@
 
 // Original source at https://github.com/elasticio/node-ntlm-client/blob/master/lib/hash.js
 
+const desjs = require('@unabandoned/des.js');
 const crypto = require('crypto');
-const desjs = require('des.js');
 const md4 = require('js-md4');
 
 function createLMResponse(challenge, lmhash) {

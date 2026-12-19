@@ -37,8 +37,8 @@
     "auth"
   ],
   "dependencies": {
+    "@unabandoned/des.js": "^1.2.3",
     "axios": "^1.22.0",
-    "des.js": "^1.1.0",
     "js-md4": "^0.5.0"
   },
   "devDependencies": {
