@@ -37,7 +37,7 @@
     "auth"
   ],
   "dependencies": {
-    "axios": "^1.22.0",
+    "axios": "^1.23.0",
     "des.js": "^1.1.0",
     "js-md4": "^0.5.0"
   },
